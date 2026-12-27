@@ -4,6 +4,8 @@ Sign in to TuneIn locally and play a favorite live station from the
 myMPD Scripts menu. The bridge refreshes favorites when you open the
 picker and resolves the stream when you select a station.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 ## Docker Compose
 
 Compose pulls the published image from `ghcr.io/bonelifer/mympd-tunein:latest`.
